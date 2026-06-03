@@ -5,7 +5,7 @@ This code example demonstrates how to enter Deep Sleep and Hibernate modes – a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242530-low-power-wakeup-from-rtc-alarm)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MzAiLCJTcGVjIE51bWJlciI6IjAwMi00MjUzMCIsIkRvYyBUaXRsZSI6IlBETDogTG93IHBvd2VyIHdha2V1cCBmcm9tIFJUQyBhbGFybSIsInJpZCI6ImtvamkubWl6dW1vdG9AaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIxLjAuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MzAiLCJTcGVjIE51bWJlciI6IjAwMi00MjUzMCIsIkRvYyBUaXRsZSI6IlBETDogTG93IHBvd2VyIHdha2V1cCBmcm9tIFJUQyBhbGFybSIsInJpZCI6ImtvamkubWl6dW1vdG9AaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIxLjEuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
 
 
 ## Requirements
@@ -249,6 +249,9 @@ When the **H** key is pressed, the RTC alarm is set and the system is configured
 <br>
 
 
+**Note:** [SystemCoreClockUpdate](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__system__functions.html#gae0c36a9591fe6e9c45ecb21a794f0f0f) function must be called before using some SysLib functions. if core clock is changed during application execution. This function gets core clock frequency and updates [SystemCoreClock](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#gaa3cd3e43291e81e795d642b79b6088e6), [cy_Hfclk0FreqHz](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#ga4bc88bcbc1ed608c76279ecb565b1f03), and [cy_PeriClkFreqHz](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#ga05a91295faafbe3095f7c51291fe4b1a).
+
+
 ## Related resources
 
 Resources  | Links
@@ -276,7 +279,7 @@ Document title: *CE242530* – *PDL: Low power wakeup from RTC alarm*
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
-
+ 1.1.0   | Added Note in Design and implementation
 <br>
 
 
